@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Group 7 Batch 2 - Solving ICT Problems</title>
+
+  <!-- Internal CSS: all styles are kept together in one file -->
+  <style>
+    /* Colours: army green is the primary colour */
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #eef0e2;
+      color: #222;
+      margin: 0;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #4b5320;
+      color: white;
+      text-align: center;
+      padding: 40px 15px 25px;
+    }
+
+    header p {
+      margin: 5px 0;
+    }
+
+    nav {
+      background-color: #3a4118;
+      text-align: center;
+      padding: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: bold;
+      display: inline-block;
+      padding: 4px 0;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      max-width: 800px;
+      margin: 20px auto;
+      padding: 0 15px;
+    }
+
+    section {
+      background-color: white;
+      border-left: 6px solid #4b5320;
+      padding: 15px 20px;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      color: #4b5320;
+      margin-top: 0;
+    }
+
+    h3 {
+      color: #3a4118;
+    }
+
+    aside {
+      background-color: #dfe3c8;
+      border: 1px solid #4b5320;
+      padding: 10px 15px;
+      margin: 15px 0;
+    }
+
+    figure {
+      margin: 15px 0;
+      padding: 10px 15px;
+      background-color: #f5f6ec;
+      border-left: 4px solid #4b5320;
+    }
+
+    figcaption {
+      font-size: 14px;
+      font-style: italic;
+    }
+
+    /* Table */
+    .table-wrap {
+      overflow-x: auto;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+    }
+
+    th, td {
+      border: 1px solid #4b5320;
+      padding: 8px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #4b5320;
+      color: white;
+    }
+
+    tr:nth-child(even) {
+      background-color: #eef0e2;
+    }
+
+    /* Form */
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    select,
+    textarea {
+      width: 100%;
+      max-width: 400px;
+      padding: 8px;
+      border: 1px solid #4b5320;
+      box-sizing: border-box;
+    }
+
+    button {
+      background-color: #4b5320;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      margin-top: 15px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #3a4118;
+    }
+
+    details {
+      margin: 8px 0;
+    }
+
+    summary {
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    progress {
+      width: 100%;
+      max-width: 400px;
+      accent-color: #4b5320;
+    }
+
+    footer {
+      background-color: #4b5320;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Group 7 Batch 2</h1>
+    <p>Computer Science Students</p>
+    <p>Building simple, practical solutions to ICT problems</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#focus">Focus</a>
+    <a href="#lifecycle">Lifecycle</a>
+    <a href="#members">Members</a>
+    <a href="#feedback">Feedback</a>
+  </nav>
+
+  <main>
+
+    <section id="about">
+      <h2>About us</h2>
+      <p>
+        We are Computer Science students. We built this website in our
+        second year, 2026. Our aim is to understand real ICT problems in
+        education and in our community, and to solve them using technology,
+        starting with the web.
+      </p>
+      <aside>
+        <strong>Our goal:</strong> useful, accessible and easy-to-maintain
+        web solutions.
+      </aside>
+      <figure>
+        <blockquote>Technology is most valuable when it solves a real problem.</blockquote>
+        <figcaption>Our team motto</figcaption>
+      </figure>
+    </section>
+
+    <section id="focus">
+      <h2>What we focus on</h2>
+      <ul>
+        <li>Identifying everyday ICT problems in education and the community</li>
+        <li>Designing simple and useful web-based solutions</li>
+        <li>Writing clean, semantic HTML and well-organised CSS</li>
+        <li>Learning, sharing knowledge and working together as a team</li>
+      </ul>
+    </section>
+
+    <section id="lifecycle">
+      <h2>How we build: Website Development Life Cycle</h2>
+      <article>
+        <h3>Our approach</h3>
+        <p>We follow the stages of the Website Development Life Cycle, and we
+        return to an earlier stage when testing or feedback shows a change is needed.</p>
+      </article>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Stage</th>
+              <th>Name</th>
+              <th>What happens</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td>Planning</td>
+              <td>Define purpose, audience, scope and resources</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>Requirements</td>
+              <td>List what the website must do and how well</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>Design</td>
+              <td>Sitemap, wireframes and layout</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>Development</td>
+              <td>Write HTML, CSS and organise files</td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td>Testing</td>
+              <td>Check pages in the browser and fix errors</td>
+            </tr>
+            <tr>
+              <td>6</td>
+              <td>Deployment</td>
+              <td>Register the domain, host and publish the site</td>
+            </tr>
+            <tr>
+              <td>7</td>
+              <td>Maintenance</td>
+              <td>Monitor, update and improve</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Website progress</h3>
+      <label for="progress">Website build progress</label>
+      <progress id="progress" value="100" max="100">100%</progress>
+    </section>
+
+    <section id="members">
+      <h2>Group members</h2>
+      <ol>
+        <li>Pius B. Wambura</li>
+        <li>Amina Leonard Ndolela</li>
+        <li>Haruni P. Elias</li>
+        <li>Magreth D. Msongwe</li>
+        <li>Andrew John Mkubo</li>
+        <li>Silvia Silasi Pamagila</li>
+        <li>Derick Nicolaus Mwaipeta</li>
+        <li>Ipyana Kanuta Mahenge</li>
+        <li>Humphrey Kweka</li>
+        <li>Ignasi Godfrid Bruno</li>
+        <li>Yusufu Issa Musa</li>
+      </ol>
+
+      <h3>Frequently asked questions</h3>
+      <details>
+        <summary>What is this website about?</summary>
+        <p>It introduces our group and shows how we apply web development to ICT problems.</p>
+      </details>
+      <details>
+        <summary>Which technologies did we use?</summary>
+        <p>HTML for structure and CSS for presentation.</p>
+      </details>
+    </section>
+
+    <section id="feedback">
+      <h2>Send us feedback</h2>
+      <form name="feedback" method="post" data-netlify="true">
+        <input type="hidden" name="form-name" value="feedback">
+
+        <label for="name">Your name</label>
+        <input type="text" id="name" name="name">
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email">
+
+        <p><strong>You are a:</strong></p>
+        <input type="radio" id="student" name="role" value="student">
+        <label for="student" style="display:inline">Student</label>
+        <input type="radio" id="visitor" name="role" value="visitor">
+        <label for="visitor" style="display:inline">Visitor</label>
+
+        <label for="topic">Topic</label>
+        <select id="topic" name="topic">
+          <option value="design">Website design</option>
+          <option value="content">Content</option>
+          <option value="idea">Project idea</option>
+        </select>
+
+        <p>
+          <input type="checkbox" id="reply" name="reply" value="yes">
+          <label for="reply" style="display:inline">I would like a reply</label>
+        </p>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4"></textarea>
+
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>group7batch2.ac.tz &copy; 2026 | Computer Science Students</p>
+  </footer>
+
+</body>
+</html>
